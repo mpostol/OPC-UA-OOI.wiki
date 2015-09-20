@@ -14,3 +14,4 @@ The Information Model and Address Space concepts are described in depth in:
 [OPC UA Information Model Deployment](http://www.commsvr.com/DownloadCenter/Publications/OPCUAInformationModelDeployment.aspx)
 
 [OPC UA Address Space Model Designer](http://www.commsvr.com/Products/OPCUA/UAModelDesigner.aspx)
+
